@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1: Animated Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="portfolio.css">
+    <style>
+        .uni-header { display: flex; align-items: center; gap: 10px; padding: 15px 30px; border-bottom: 1px solid rgba(255,255,255,0.06); background: #0f0f1a; font-family: 'Inter', sans-serif; }
+        .uni-header img { width: 35px; height: 35px; border-radius: 8px; object-fit: contain; background: #fff; padding: 2px; }
+        .uni-header span { color: #888; font-size: 0.85rem; font-weight: 600; }
+        .instructions { font-family: 'Inter', sans-serif; background: #0f0f1a; color: #e0e0e0; padding: 30px; border-bottom: 2px dashed rgba(76,175,80,0.3); }
+        .instructions h1 { color: #4caf50; margin-bottom: 5px; font-size: 1.8rem; }
+        .instructions .desc { color: #888; margin-bottom: 25px; }
+        .task { background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06); border-radius: 10px; padding: 20px; margin-bottom: 15px; }
+        .task h3 { color: #fff; margin-bottom: 8px; }
+        .task-num { color: #4caf50; font-weight: 700; }
+        .hint { background: rgba(76,175,80,0.08); border: 1px solid rgba(76,175,80,0.2); border-radius: 8px; padding: 12px; margin-top: 8px; font-size: 0.9rem; }
+        .hint strong { color: #4caf50; }
+        .instructions code { background: rgba(255,255,255,0.08); padding: 2px 8px; border-radius: 4px; color: #4caf50; font-family: monospace; direction: ltr; display: inline-block; }
+    </style>
+</head>
+<body>
+    <!-- =============================================
+         PORTFOLIO HTML - Style in portfolio.css
+         ============================================= -->
+
+    <!-- Navbar -->
+    <nav class="portfolio-nav">
+        <div class="nav-logo">Portfolio</div>
+        <ul class="nav-menu">
+            <li><a href="#hero-section" class="nav-link">Home</a></li>
+            <li><a href="#skills-section" class="nav-link">Skills</a></li>
+            <li><a href="#projects-section" class="nav-link">Projects</a></li>
+            <li><a href="#contact-section" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero-section">
+        <div class="hero-content">
+            <p class="hero-greeting">Hello, I am</p>
+            <h1 class="hero-name">soad</h1>
+            <p class="hero-role">Front-End Developer</p>
+            <p class="hero-desc">I create beautiful, responsive, and animated web experiences using modern CSS techniques.</p>
+            <div class="hero-actions">
+                <a href="#projects-section" class="btn-hero-primary">View My Work</a>
+                <a href="#contact-section" class="btn-hero-secondary">Get In Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section" id="skills-section">
+        <h2 class="section-title">My Skills</h2>
+        <p class="section-desc">Technologies and tools I work with</p>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <div class="skill-icon">&#128421;</div>
+                <h3>HTML5</h3>
+                <p>Semantic markup and accessibility</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">&#127912;</div>
+                <h3>CSS3</h3>
+                <p>Animations, Grid, Flexbox</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">&#9889;</div>
+                <h3>JavaScript</h3>
+                <p>ES6+, DOM manipulation</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">&#128736;</div>
+                <h3>Git & GitHub</h3>
+                <p>Version control and collaboration</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">&#128241;</div>
+                <h3>Responsive Design</h3>
+                <p>Mobile-first approach</p>
+            </div>
+            <div class="skill-card">
+                <div class="skill-icon">&#127775;</div>
+                <h3>Bootstrap</h3>
+                <p>Rapid UI development</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects-section">
+        <h2 class="section-title">My Projects</h2>
+        <p class="section-desc">Some of my recent work</p>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop" alt="Project 1" class="project-image">
+                <div class="project-overlay">
+                    <h3>E-Commerce Dashboard</h3>
+                    <p>HTML, CSS, JavaScript</p>
+                    <a href="#" class="project-btn">View Project</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?w=400&h=300&fit=crop" alt="Project 2" class="project-image">
+                <div class="project-overlay">
+                    <h3>Weather Application</h3>
+                    <p>JavaScript, API Integration</p>
+                    <a href="#" class="project-btn">View Project</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=400&h=300&fit=crop" alt="Project 3" class="project-image">
+                <div class="project-overlay">
+                    <h3>Mobile App Landing</h3>
+                    <p>HTML, CSS, Bootstrap</p>
+                    <a href="#" class="project-btn">View Project</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact-section">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-desc">Feel free to reach out for collaborations or just a friendly chat</p>
+        <div class="contact-links">
+            <a href="#" class="contact-link">Email</a>
+            <a href="#" class="contact-link">GitHub</a>
+            <a href="#" class="contact-link">LinkedIn</a>
+            <a href="#" class="contact-link">Twitter</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="portfolio-footer">
+        <p>Built with pure CSS animations | Al-Aqsa University - Web Development 1</p>
+    </footer>
+
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v833ccba57c9e4d2798f2e76cebdd09a11778172276447" integrity="sha512-57MDmcccJXYtNnH+ZiBwzC4jb2rvgVCEokYN+L/nLlmO8rfYT/gIpW2A569iJ/3b+0UEasghjuZH/ma3wIs/EQ==" data-cf-beacon='{"version":"2024.11.0","token":"a1dabd9b83e64f32bc03a4b3ded9fb02","r":1,"server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
